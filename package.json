@@ -1,0 +1,14 @@
+{
+  "name": "the-dreadfort",
+  "version": "3.0.0",
+  "description": "The Dreadfort — Medieval Multiplayer Dungeon Crawler",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.16.0"
+  }
+}
